@@ -19,6 +19,9 @@ export const metadata = {
   icons: {
     icon: "/Logo.png", 
   },
+  other: {
+    "facebook-domain-verification": "02ljiczds2ckuwkw5f4ruwzrpx4cvd",
+  },
 };
 export default function RootLayout({ children }) {
   return (
